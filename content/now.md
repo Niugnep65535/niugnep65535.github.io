@@ -1,6 +1,5 @@
 ---
-title: "現況"
-date: 2026-11-26
+title: 現況
 draft: false
 ---
-這裡放你最近做的事
+測試
